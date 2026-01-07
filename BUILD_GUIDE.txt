@@ -1,0 +1,51 @@
+================================================================================
+HOW TO BUILD THE CALCULATOR.EXE
+================================================================================
+
+Python is required to build the executable. If you see this message, Python may
+not be installed or not in your system PATH.
+
+STEP 1: Install Python (if not already installed)
+--------------------------------------------------
+1. Download Python from: https://www.python.org/downloads/
+2. During installation, CHECK THE BOX "Add Python to PATH"
+3. Complete the installation
+
+STEP 2: Verify Python is installed
+-----------------------------------
+Open Command Prompt or PowerShell and type:
+    python --version
+
+If you see a version number (like "Python 3.11.0"), you're ready!
+
+STEP 3: Build the executable
+-----------------------------
+Option A - Double-click: build_exe.bat
+
+Option B - Command line:
+    cd C:\Users\vrudi\calculator_app
+    python build_exe.py
+
+Option C - Use the helper script:
+    python find_and_build.py
+
+The build process will:
+1. Install PyInstaller (if needed)
+2. Create Calculator.exe in the 'dist' folder
+3. The .exe will be standalone (no Python needed to run it)
+
+TROUBLESHOOTING
+---------------
+If "python" command not found:
+- Python may not be in PATH
+- Try: py build_exe.py (Windows Python launcher)
+- Or find Python installation and use full path:
+  C:\Python3x\python.exe build_exe.py
+
+If build fails:
+- Make sure you're in the calculator_app folder
+- Check that calculator.py exists
+- Try: python -m pip install --upgrade pip
+- Then: python -m pip install pyinstaller
+
+================================================================================
